@@ -5,17 +5,17 @@
     <link>https://weavebyte.github.io/kino-morning-radio/feed.xml</link>
     <description>평일 아침, 의류·패션 산업과 AI, 경제 소식을 두 진행자가 대화로 전하는 한국어 라디오. AI 음성으로 제작합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:44:41 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:06:10 +0900</lastBuildDate>
     <atom:link href="https://weavebyte.github.io/kino-morning-radio/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Kino Morning Radio</itunes:author>
-    <itunes:image href="https://weavebyte.github.io/kino-morning-radio/cover.jpg" />
+    <itunes:image href="https://weavebyte.github.io/kino-morning-radio/cover-2.jpg" />
     <itunes:category>News<itunes:category>Daily News</itunes:category>
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <image>
-      <url>https://weavebyte.github.io/kino-morning-radio/cover.jpg</url>
+      <url>https://weavebyte.github.io/kino-morning-radio/cover-2.jpg</url>
       <title>Kino Morning Radio</title>
       <link>https://weavebyte.github.io/kino-morning-radio/feed.xml</link>
     </image>
